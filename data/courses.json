@@ -1,0 +1,512 @@
+{
+  "ENGL 15": {
+    "name": "Rhetoric and Composition",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring",
+      "Summer"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CAS 100A": {
+    "name": "Effective Speech",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "ENGL 202C": {
+    "name": "Technical Writing",
+    "credits": 3,
+    "prerequisites": [
+      "ENGL 15"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "ECON 102": {
+    "name": "Introductory Microeconomic Analysis",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "PSYCH 100": {
+    "name": "Introduction to Psychology",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "SOC 1": {
+    "name": "Introductory Sociology",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "MATH 140": {
+    "name": "Calculus With Analytic Geometry I",
+    "credits": 4,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring",
+      "Summer"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "MATH 141": {
+    "name": "Calculus With Analytic Geometry II",
+    "credits": 4,
+    "prerequisites": [
+      "MATH 140"
+    ],
+    "offered": [
+      "Fall",
+      "Spring",
+      "Summer"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "MATH 220": {
+    "name": "Matrices",
+    "credits": 2,
+    "prerequisites": [
+      "MATH 140"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "MATH 230": {
+    "name": "Calculus and Vector Analysis",
+    "credits": 4,
+    "prerequisites": [
+      "MATH 141"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "STAT 200": {
+    "name": "Elementary Statistics",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring",
+      "Summer"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "STAT 318": {
+    "name": "Elementary Probability",
+    "credits": 3,
+    "prerequisites": [
+      "MATH 141"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "STAT 401": {
+    "name": "Experimental Methods I",
+    "credits": 3,
+    "prerequisites": [
+      "STAT 200"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "STAT 462": {
+    "name": "Applied Linear Regression",
+    "credits": 3,
+    "prerequisites": [
+      "STAT 401"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "PHYS 211": {
+    "name": "General Physics: Mechanics",
+    "credits": 4,
+    "prerequisites": [
+      "MATH 140"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "PHYS 212": {
+    "name": "General Physics: Electricity and Magnetism",
+    "credits": 4,
+    "prerequisites": [
+      "PHYS 211",
+      "MATH 141"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 131": {
+    "name": "Programming and Computation I",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring",
+      "Summer"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 132": {
+    "name": "Programming and Computation II",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 131"
+    ],
+    "offered": [
+      "Fall",
+      "Spring",
+      "Summer"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 221": {
+    "name": "Object Oriented Programming with Web Applications",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 132"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 311": {
+    "name": "Systems Programming",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 132"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 312": {
+    "name": "Computer Organization and Architecture",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 132"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 330": {
+    "name": "Advanced Programming",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 132"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 360": {
+    "name": "Discrete Mathematics for Computer Science",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 132"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 412": {
+    "name": "Data Structure Lab",
+    "credits": 1.5,
+    "prerequisites": [
+      "CMPSC 132"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 413": {
+    "name": "Algorithms Lab",
+    "credits": 1.5,
+    "prerequisites": [
+      "CMPSC 132"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "difficulty": 2,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 430": {
+    "name": "Database Design",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 221"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 438": {
+    "name": "Computer Network Architecture",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 312"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 441": {
+    "name": "Artificial Intelligence",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 462",
+      "CMPSC 360"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "difficulty": 5,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 445": {
+    "name": "Machine Learning",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 441",
+      "STAT 318",
+      "MATH 220"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "difficulty": 5,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 446": {
+    "name": "Data Mining",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 430",
+      "STAT 318"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 457": {
+    "name": "Computer Graphics",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 221",
+      "MATH 220"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 460": {
+    "name": "Principles of Programming Languages",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 221",
+      "CMPSC 360"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 462": {
+    "name": "Data Structures",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 221"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 463": {
+    "name": "Design and Analysis of Algorithms",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 462",
+      "CMPSC 360"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 5,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 469": {
+    "name": "Formal Languages and Computation",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 360"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 470": {
+    "name": "Compilers",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 469"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 5,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 472": {
+    "name": "Operating Systems",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 312"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 5,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 487W": {
+    "name": "Software Engineering Design",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 221"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "CMPSC 488": {
+    "name": "CMPSC Project",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 487W"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "difficulty": 4,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  },
+  "DS 220": {
+    "name": "Data Science (DS 220)",
+    "credits": 3,
+    "prerequisites": [
+      "CMPSC 131"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "difficulty": 3,
+    "source": "team assumption - verify prerequisites and terms with Penn State"
+  }
+}

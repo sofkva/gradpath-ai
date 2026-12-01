@@ -1,0 +1,264 @@
+{
+  "source": "Demo student (from sample What-if report)",
+  "gpa": 3.69,
+  "level": "8th Sem",
+  "completed": {
+    "CMPSC 131": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2023"
+    },
+    "ENGL 15": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2023"
+    },
+    "KINES 81": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2023"
+    },
+    "MATH 140": {
+      "credits": 4.0,
+      "grade": "B",
+      "term": "Fall 2023"
+    },
+    "PSU 1": {
+      "credits": 1.0,
+      "grade": "A-",
+      "term": "Fall 2023"
+    },
+    "SPAN 1": {
+      "credits": 4.0,
+      "grade": "A",
+      "term": "Fall 2023"
+    },
+    "CAS 100A": {
+      "credits": 3.0,
+      "grade": "A-",
+      "term": "Spring 2024"
+    },
+    "CMPSC 132": {
+      "credits": 3.0,
+      "grade": "A-",
+      "term": "Spring 2024"
+    },
+    "MATH 141": {
+      "credits": 4.0,
+      "grade": "A",
+      "term": "Spring 2024"
+    },
+    "PHYS 211": {
+      "credits": 4.0,
+      "grade": "TR",
+      "term": "Fall 2024"
+    },
+    "SOC 1": {
+      "credits": 3.0,
+      "grade": "A-",
+      "term": "Spring 2024"
+    },
+    "ANTH 21": {
+      "credits": 3.0,
+      "grade": "A-",
+      "term": "Fall 2024"
+    },
+    "ARTH 120": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2024"
+    },
+    "CMPSC 312": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2024"
+    },
+    "CMPSC 330": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2024"
+    },
+    "CMPSC 360": {
+      "credits": 3.0,
+      "grade": "A-",
+      "term": "Fall 2024"
+    },
+    "COMM 100N": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2024"
+    },
+    "BIOET 110N": {
+      "credits": 3.0,
+      "grade": "A-",
+      "term": "Spring 2025"
+    },
+    "CMPSC 462": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2025"
+    },
+    "CMPSC 469": {
+      "credits": 3.0,
+      "grade": "B",
+      "term": "Spring 2025"
+    },
+    "INART 115": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2025"
+    },
+    "KOR 121": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2025"
+    },
+    "MATH 220": {
+      "credits": 3.0,
+      "grade": "A-",
+      "term": "Spring 2025"
+    },
+    "CMPSC 221": {
+      "credits": 3.0,
+      "grade": "B-",
+      "term": "Fall 2025"
+    },
+    "CMPSC 430": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2025"
+    },
+    "CMPSC 457": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2025"
+    },
+    "ENGL 202C": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Fall 2025"
+    },
+    "STAT 318": {
+      "credits": 3.0,
+      "grade": "D",
+      "term": "Fall 2025"
+    },
+    "STAT 401": {
+      "credits": 3.0,
+      "grade": "B",
+      "term": "Fall 2025"
+    },
+    "ARTH 226": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2026"
+    },
+    "CMPSC 446": {
+      "credits": 3.0,
+      "grade": "B+",
+      "term": "Spring 2026"
+    },
+    "CMPSC 470": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2026"
+    },
+    "CMPSC 472": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2026"
+    },
+    "CMPSC 487W": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2026"
+    },
+    "NUTR 251": {
+      "credits": 3.0,
+      "grade": "A",
+      "term": "Spring 2026"
+    }
+  },
+  "inProgress": {
+    "CAS 352": {
+      "credits": 3.0,
+      "term": "Fall",
+      "year": 2026
+    },
+    "CMPSC 412": {
+      "credits": 1.5,
+      "term": "Fall",
+      "year": 2026
+    },
+    "CMPSC 413": {
+      "credits": 1.5,
+      "term": "Fall",
+      "year": 2026
+    },
+    "CMPSC 441": {
+      "credits": 3.0,
+      "term": "Fall",
+      "year": 2026
+    },
+    "CMPSC 463": {
+      "credits": 3.0,
+      "term": "Fall",
+      "year": 2026
+    },
+    "A-I 100": {
+      "credits": 3.0,
+      "term": "Spring",
+      "year": 2027
+    },
+    "CMPSC 438": {
+      "credits": 3.0,
+      "term": "Spring",
+      "year": 2027
+    },
+    "CMPSC 460": {
+      "credits": 3.0,
+      "term": "Spring",
+      "year": 2027
+    },
+    "CMPSC 488": {
+      "credits": 3.0,
+      "term": "Spring",
+      "year": 2027
+    }
+  },
+  "lowGrades": [
+    "STAT 318"
+  ],
+  "options": {
+    "Data Science Option": {
+      "code": "CMPAB_BS-DS",
+      "groups": [
+        {
+          "name": "Prescribed Courses - 2.5 or higher",
+          "needed": 6.0,
+          "choices": [
+            "CMPSC 445",
+            "DS 220"
+          ],
+          "option": "CMPAB_BS-DS"
+        },
+        {
+          "name": "Prescribed Courses",
+          "needed": 3.0,
+          "choices": [
+            "STAT 462"
+          ],
+          "option": "CMPAB_BS-DS"
+        }
+      ],
+      "totalNeeded": 9.0
+    },
+    "General Option": {
+      "code": "CMPAB_BS-GEN",
+      "groups": [],
+      "totalNeeded": null
+    }
+  },
+  "startTerm": "Spring",
+  "startYear": 2027
+}
