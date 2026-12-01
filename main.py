@@ -61,7 +61,7 @@ h4, h5, h6 {
 }
 
 [data-testid="stSidebar"] .block-container {
-    padding-top: 1rem !important;   /* moves logo/title higher */
+    padding-top: 1rem !important;   /* original title spacing */
     padding-bottom: 1.25rem !important;
 }
 
@@ -91,6 +91,7 @@ h4, h5, h6 {
     margin-bottom: 0.35rem !important;
     font-family: 'Lora', serif !important;
     font-size: 2rem !important;
+    text-align: left !important;
     color: #FFFFFF !important;
 }
 
@@ -294,7 +295,7 @@ algorithm = st.sidebar.selectbox(
 
 st.sidebar.divider()
 
-summer = st.sidebar.checkbox("Include summer terms", False)
+summer = False
 startOptions = termList(summer)
 wantStart = p["startTerm"] if p else "Fall"
 start = st.sidebar.selectbox(
@@ -365,7 +366,7 @@ def semesterTable(r, cat):
 def showPlan(r, q):
     cat = q["cat"]
     if r["status"] != "Solved":
-        st.error("No plan: " + r["status"] + ". Try a higher credit limit, a later finish, or summer terms.")
+        st.error("No plan: " + r["status"] + ". Try a higher credit limit or a later finish.")
         return
     if r["note"]:
         st.warning(r["note"])

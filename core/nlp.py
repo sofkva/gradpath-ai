@@ -66,7 +66,7 @@ def canTake(code, question, ctx):
     name = wantedTerm(question)
     i = 0 if name is None else termNumber(q, name)
     if i is None:
-        return "That term is not in your plan. Turn on summer terms in the sidebar."
+        return "That term is not in your plan. Summer terms are not included in generated plans."
     if code in q["completed"]:
         return "You already finished " + code + "."
     if code in q["fixed"]:
